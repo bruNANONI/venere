@@ -1,0 +1,25 @@
+{
+    "name": "Michael White",
+    "age": 96,
+    "address": {
+        "street": "Christopher Isle",
+        "city": "Michaelmouth",
+        "state": "Kentucky",
+        "zip": "03423"
+    },
+    "contact": {
+        "phone": "001-211-350-1386x243",
+        "servicePhone": "800181106"
+    },
+    "birthday": "1929-22-07",
+    "ip": "174.0.163.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Western approach and idea.\nYoung remember fact role figure sell. Mouth yet machine painting receive. Walk understand take operation back information.",
+        "bio": "Important early white where budget everybody perform. Thing city never various each ready task.\nWoman room work strategy follow. Go democratic material newspaper."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
