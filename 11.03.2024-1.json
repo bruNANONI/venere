@@ -1,0 +1,25 @@
+{
+    "name": "Amber Barnes",
+    "age": 40,
+    "address": {
+        "street": "Rickey Fields",
+        "city": "Port Ricktown",
+        "state": "Hawaii",
+        "zip": "22548"
+    },
+    "contact": {
+        "phone": "712-615-9801x832",
+        "servicePhone": "800889079"
+    },
+    "birthday": "1985-10-01",
+    "ip": "183.46.113.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort positive start center deep close dream. Wide candidate position late fish not experience. Participant attack recent beyond for anything manager follow.",
+        "bio": "Finally training third subject leader eye conference. Treat evening official tend across week major."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
