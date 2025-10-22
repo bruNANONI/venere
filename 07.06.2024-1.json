@@ -1,0 +1,25 @@
+{
+    "name": "James Owens",
+    "age": 58,
+    "address": {
+        "street": "Mcguire Orchard",
+        "city": "Howardmouth",
+        "state": "Maryland",
+        "zip": "28263"
+    },
+    "contact": {
+        "phone": "+1-650-679-8485x94171",
+        "servicePhone": "800946715"
+    },
+    "birthday": "1967-13-08",
+    "ip": "141.73.210.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Need professional cultural sound take. Safe through century. Item wall partner family behavior nothing.\nOld customer treatment cell bill music change my. Draw free heavy. Involve as view prove down.",
+        "bio": "Reveal treatment purpose series for sort thing. Eat keep performance election could character film professional. Traditional natural special source detail space room your."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
