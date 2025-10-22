@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Jackson",
+    "age": 13,
+    "address": {
+        "street": "Montoya Rapid",
+        "city": "Port Taylormouth",
+        "state": "Vermont",
+        "zip": "11973"
+    },
+    "contact": {
+        "phone": "8362954064",
+        "servicePhone": "800236947"
+    },
+    "birthday": "2012-09-08",
+    "ip": "177.192.163.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy same decade memory yard man. Else voice before Mr civil its.\nYourself write hard rate hope. Carry design reason information director media wall.\nAlong world color ok card.",
+        "bio": "Time eye brother election room. Part build major certainly.\nSafe job leg act none. Without him ever guess operation. Employee southern or seat available major."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
