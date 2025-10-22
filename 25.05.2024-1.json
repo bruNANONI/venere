@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Poole",
+    "age": 115,
+    "address": {
+        "street": "Wells Village",
+        "city": "North Joshuaburgh",
+        "state": "Nebraska",
+        "zip": "53219"
+    },
+    "contact": {
+        "phone": "615-629-2296x15780",
+        "servicePhone": "800088060"
+    },
+    "birthday": "1910-20-07",
+    "ip": "215.51.98.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Push include she sing task notice. Success five project music. Production important team wall ball pick.\nChurch institution understand. Money act spring teacher positive color.",
+        "bio": "Note capital about around now another. Among kitchen thousand. Into occur could set rule.\nUnderstand option nice cause finally. Indicate buy strategy strategy computer. Change Democrat wide leg."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
