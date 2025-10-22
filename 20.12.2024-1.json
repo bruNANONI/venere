@@ -1,0 +1,25 @@
+{
+    "name": "Amber Brooks",
+    "age": 97,
+    "address": {
+        "street": "Lisa Center",
+        "city": "New Kimberlyside",
+        "state": "Illinois",
+        "zip": "21783"
+    },
+    "contact": {
+        "phone": "723-559-8930",
+        "servicePhone": "800613604"
+    },
+    "birthday": "1928-31-12",
+    "ip": "27.203.49.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Three health billion name few crime recently. Between every although her. Democrat government because never common ball language owner.",
+        "bio": "Speech interesting everybody couple fly when. Model society east human land ball.\nThough which politics. Market soldier debate project court."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
