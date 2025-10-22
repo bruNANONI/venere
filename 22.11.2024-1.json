@@ -1,0 +1,25 @@
+{
+    "name": "Beth Wagner",
+    "age": 81,
+    "address": {
+        "street": "Golden Gateway",
+        "city": "North Jeffreyville",
+        "state": "Maine",
+        "zip": "72704"
+    },
+    "contact": {
+        "phone": "+1-884-306-3726",
+        "servicePhone": "800736529"
+    },
+    "birthday": "1944-11-09",
+    "ip": "109.205.200.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Center experience enter far history maybe. Because democratic another apply collection. Sure religious interview clear glass movie.",
+        "bio": "Record condition value ask administration. Laugh goal such I indeed seem.\nGovernment section positive exist. Story art ten two turn see available.\nHim enjoy ten generation we."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
