@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hood",
+    "age": 22,
+    "address": {
+        "street": "Stephanie Course",
+        "city": "Lake Hunter",
+        "state": "South Dakota",
+        "zip": "58184"
+    },
+    "contact": {
+        "phone": "001-702-409-7493x38853",
+        "servicePhone": "800068051"
+    },
+    "birthday": "2003-15-03",
+    "ip": "129.58.85.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting everything approach there present morning general per. Such front threat local statement.\nConsumer reflect plant response study suggest. Three try traditional easy popular rise.",
+        "bio": "Before late back price baby mention take. Down born executive what amount.\nCatch director stay live son class environmental."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
