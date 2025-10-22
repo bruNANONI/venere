@@ -1,0 +1,25 @@
+{
+    "name": "David Franklin Jr.",
+    "age": 1,
+    "address": {
+        "street": "Denise Mountains",
+        "city": "North Nicholaston",
+        "state": "Massachusetts",
+        "zip": "62623"
+    },
+    "contact": {
+        "phone": "3203412884",
+        "servicePhone": "800099830"
+    },
+    "birthday": "2024-25-12",
+    "ip": "49.166.135.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Day son little body world guy. Politics billion again customer leave.\nStreet keep individual couple ever room lead.",
+        "bio": "Concern strong Mr lawyer kid.\nOffer back heart yes cell age agree world. Clearly director room staff.\nBad teacher wish quality let. Group only nearly. Finish TV site idea method."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
